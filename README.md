@@ -44,7 +44,7 @@ docker compose up -d
 
 ## 3. Annotate Datasets
 
-- Open Label Studio: `http://localhost:8080`
+- Open Label Studio: http://localhost:8080
 
 - Create a project (Object Detection template)
 
@@ -52,7 +52,7 @@ docker compose up -d
 
   - Storage Type: AWS S3
 
-  - Endpoint: `http://minio:9000`
+  - Endpoint: http://minio:9000
 
   - Bucket Name: raw-datasets
 
@@ -72,7 +72,7 @@ docker compose up -d
 
 - Export dataset
 
-- Create new DVC and Git repos for the dataset based on `https://github.maf-roda.com/vracaud-minuzzi/yolo-dvc-mlflow-demo`
+- Create new DVC and Git repos for the dataset based on https://github.maf-roda.com/vracaud-minuzzi/yolo-dvc-mlflow-demo
 
 ## Optionnal: Pre annotate datasets
 
@@ -86,7 +86,7 @@ To do it:
 - Place the Yolo model you want to use (official or custom one) in the `yolo-backend/models` directory
 - Link the model with your `Label Studio` project in the `Settings/Model` tab:
   - Name: YOLO (Not important)
-  - Backend URL: `http://yolo-backend:9090
+  - Backend URL: http://yolo-backend:9090
   - Interactive preannotations: True
 - Add the model to the project config in `Settings/Labeling Interface/Code`
 
@@ -109,4 +109,4 @@ Example with a custom model:
 > - model_path: the model path in the `yolo-backend/models` directory
 > - model_score_threshold: detections will be displayed if above this value
 
-For more information: `https://labelstud.io/tutorials/yolo`
+For more information: https://labelstud.io/tutorials/yolo

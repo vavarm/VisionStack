@@ -61,6 +61,10 @@ docker compose up -d
   - Access Key: <user> (e.g., admin)
 
   - Secret Key: <password> (e.g., password)
+ 
+  - Treat every bucket object as a source file: Enabled
+ 
+  - Use pre-signed URLs: Disabled
 
 - Upload images in MinIO
 
